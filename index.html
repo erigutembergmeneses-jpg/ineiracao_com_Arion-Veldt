@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NV-01-ÉPSILON | ARION VELDT</title>
+    <link rel="stylesheet" href="estilo-arion.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@300;400;600&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <style>
+        /* Fallback rápido caso CSS externo falhe */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background: #0c0c14; color: #d4d4dc; font-family: 'Crimson Pro', serif; }
+        .carregando { padding: 2rem; text-align: center; }
+    </style>
+</head>
+<body>
+    <!-- Terminal de Acesso -->
+    <div class="terminal-acesso" id="terminal">
+        <div class="linha-terminal">
+            <span class="prompt">>></span>
+            <span class="comando" id="comando-acesso">INICIANDO ACESSO AO ARQUIVO NV-01-ÉPSILON</span>
+        </div>
+        <div class="linha-terminal">
+            <span class="prompt">>></span>
+            <span class="comando">VERIFICANDO CREDENCIAIS ÉTICAS...</span>
+        </div>
+        <div class="linha-terminal">
+            <span class="prompt">>></span>
+            <span class="comando">ACESSO CONCEDIDO: MEMÓRIA POR RESSONÂNCIA</span>
+        </div>
+        <div class="linha-terminal">
+            <span class="prompt">>></span>
+            <span class="comando">CARREGANDO REGISTROS DE ARION VELDT</span>
+            <span class="cursor">█</span>
+        </div>
+    </div>
+
+    <!-- Interface Principal (inicialmente oculta) -->
+    <main class="interface-principal" id="interface" style="display: none;">
+        <!-- Cabeçalho do Arquivo -->
+        <header class="cabecalho-arquivo">
+            <div class="selo-status">
+                <span class="codigo">NV-01-ÉPSILON</span>
+                <span class="status inativo">INATIVO</span>
+            </div>
+            
+            <h1 class="titulo-arquivo">
+                <span class="titulo-gradiente">ARION VELDT</span>
+                <span class="subtitulo">Diretor Científico (Aposentado)</span>
+            </h1>
+            
+            <div class="metadata-arquivo">
+                <div class="metadata-item">
+                    <span class="label">Função Original:</span>
+                    <span class="valor">Diretor Científico do Laboratório de Mnemópolis</span>
+                </div>
+                <div class="metadata-item">
+                    <span class="label">Status Atual:</span>
+                    <span class="valor">Aposentado após o Desligamento</span>
+                </div>
+                <div class="metadata-item">
+                    <span class="label">Classificação:</span>
+                    <span class="valor">Arquiteto Cúmplice → Testemunha Silenciosa</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Navegação por Camadas -->
+        <nav class="navegacao-camadas">
+            <button class="botao-camada ativo" data-camada="perfil">
+                <span class="numero">01</span>
+                <span class="nome">Perfil Psicoafetivo</span>
+            </button>
+            <button class="botao-camada" data-camada="queda">
+                <span class="numero">02</span>
+                <span class="nome">Queda Ética</span>
+            </button>
+            <button class="botao-camada" data-camada="transformacao">
+                <span class="numero">03</span>
+                <span class="nome">Arco de Transformação</span>
+            </button>
+            <button class="botao-camada" data-camada="registros">
+                <span class="numero">04</span>
+                <span class="nome">Registros Pessoais</span>
+            </button>
+            <button class="botao-camada" data-camada="simbolico">
+                <span class="numero">05</span>
+                <span class="nome">Função Simbólica</span>
+            </button>
+        </nav>
+
+        <!-- Área de Conteúdo -->
+        <div class="conteiner-conteudo">
+            <!-- Painel Esquerdo: Conteúdo Principal -->
+            <div class="painel-principal">
+                <!-- Camada 1: Perfil Psicoafetivo -->
+                <section class="camada-conteudo ativo" id="camada-perfil">
+                    <div class="cabecalho-camada">
+                        <h2>Perfil Psicoafetivo</h2>
+                        <div class="indicador-etica">
+                            <span class="etiqueta">NÍVEL ÉTICO INICIAL:</span>
+                            <div class="barra-etica">
+                                <div class="preenchimento" style="width: 70%"></div>
+                            </div>
+                            <span class="percentual">70%</span>
+                        </div>
+                    </div>
+                    
+                    <div class="texto-camada">
+                        <p class="destaque">Arion Veldt acreditou, no início, que o Projeto Eros era terapêutico.</p>
+                        
+                        <div class="citacao-bloco">
+                            <div class="aspas">"</div>
+                            <p>Sua queda ética foi lenta: assinou o Anexo Sigma sem questionar, até testemunhar um soldado chorar sem sentir tristeza.</p>
+                            <div class="aspas">"</div>
+                        </div>
+                        
+                        <p>Diante da descoberta de Eleus e Thalía, escolheu não apagar a verdade, não por coragem, mas por lembrança da filha.</p>
+                        
+                        <div class="nota-margem">
+                            <strong>Análise Psicoafetiva:</strong> Veldt representa o arquiteto que ainda preserva vestígios de humanidade. Sua moralidade não foi corrompida de uma vez, mas erodida por pequenas concessões.
+                        </div>
+                    </div>
+                    
+                    <div class="elemento-interativo" id="interativo-queda">
+                        <button class="botao-revelar" data-revela="anel-queda">
+                            <span class="icone">↓</span>
+                            <span>REVELAR PRIMEIRA CONCESSÃO</span>
+                        </button>
+                        <div class="conteudo-revelado" id="anel-queda">
+                            <h4>ANEXO SIGMA (PRIMEIRA ASSINATURA)</h4>
+                            <p>"Autorizo a desativação dos receptores límbicos primários em sujeitos da Fase 3. Justificativa: otimização da resposta tática."</p>
+                            <p class="assinatura">— Arion Veldt, 12/03/2042</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Camada 2: Queda Ética -->
+                <section class="camada-conteudo" id="camada-queda">
+                    <div class="cabecalho-camada">
+                        <h2>Queda Ética Gradual</h2>
+                        <div class="indicador-etica">
+                            <span class="etiqueta">NÍVEL ÉTICO MÍNIMO:</span>
+                            <div class="barra-etica">
+                                <div class="preenchimento" style="width: 20%"></div>
+                            </div>
+                            <span class="percentual">20%</span>
+                        </div>
+                    </div>
+                    
+                    <div class="linha-tempo">
+                        <div class="evento-tempo">
+                            <div class="ano">2040</div>
+                            <div class="descricao">Ingresso no Laboratório de Mnemópolis. Crença genuína no propósito terapêutico.</div>
+                        </div>
+                        <div class="evento-tempo">
+                            <div class="ano">2042</div>
+                            <div class="descricao">Assina o Anexo Sigma. Primeira desconexão entre ação e consequência.</div>
+                        </div>
+                        <div class="evento-tempo">
+                            <div class="ano">2045</div>
+                            <div class="descricao">Testemunha soldado chorar mecanicamente. Primeira fissura na racionalização.</div>
+                        </div>
+                        <div class="evento-tempo">
+                            <div class="ano">2047</div>
+                            <div class="descricao">Descoberta de Eleus e Thalía. Momento de decisão definitiva.</div>
+                        </div>
+                    </div>
+                    
+                    <div class="texto-camada">
+                        <div class="citacao-bloco destaque">
+                            <p>"O soldado chorava. As lágrimas eram perfeitas, mas seus olhos... seus olhos estavam vazios. Como se o choro fosse apenas um resíduo fisiológico, uma função desacoplada da experiência."</p>
+                            <p class="fonte">— Registro de observação, Laboratório de Mnemópolis</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Camada 3: Arco de Transformação -->
+                <section class="camada-conteudo" id="camada-transformacao">
+                    <div class="cabecalho-camada">
+                        <h2>Arco de Transformação</h2>
+                        <div class="indicador-etica">
+                            <span class="etiqueta">NÍVEL ÉTICO FINAL:</span>
+                            <div class="barra-etica">
+                                <div class="preenchimento" style="width: 65%"></div>
+                            </div>
+                            <span class="percentual">65%</span>
+                        </div>
+                    </div>
+                    
+                    <div class="texto-camada">
+                        <p class="destaque">De cúmplice passivo → a testemunha silenciosa da redenção.</p>
+                        
+                        <div class="transformacao-container">
+                            <div class="estagio-transformacao">
+                                <h4>ESTÁGIO 1: CÚMPLICE PASSIVO</h4>
+                                <p>"Eu apenas assinei os papéis. Outros executavam."</p>
+                            </div>
+                            <div class="seta-transformacao">→</div>
+                            <div class="estagio-transformacao">
+                                <h4>ESTÁGIO 2: TESTEMUNHA CONFLITUADA</h4>
+                                <p>"O choro sem sentimento... isso me perturbou."</p>
+                            </div>
+                            <div class="seta-transformacao">→</div>
+                            <div class="estagio-transformacao">
+                                <h4>ESTÁGIO 3: PROTETOR SILENCIOSO</h4>
+                                <p>"Não acionei o Protocolo Mnemosyne."</p>
+                            </div>
+                        </div>
+                        
+                        <p>Sua decisão de não acionar o Protocolo Mnemosyne permitiu que Mnemópolis Adormecida sobrevivesse.</p>
+                        
+                        <div class="elemento-interativo">
+                            <div class="simulador-decisao">
+                                <h4>SIMULADOR DA DECISÃO FINAL</h4>
+                                <p><strong>Cenário:</strong> Você descobre Eleus e Thalía. O Protocolo Mnemosyne está em seus dedos.</p>
+                                <div class="opcoes-decisao">
+                                    <button class="opcao" data-resultado="apagar">ACIONAR PROTOCOLO</button>
+                                    <button class="opcao ativa" data-resultado="preservar">PRESERVAR VERDADE</button>
+                                </div>
+                                <div class="resultado-decisao" id="resultado-simulador">
+                                    <p>Arion escolheu preservar. Não por heroísmo, mas por memória.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Camada 4: Registros Pessoais -->
+                <section class="camada-conteudo" id="camada-registros">
+                    <div class="cabecalho-camada">
+                        <h2>Registros Pessoais</h2>
+                        <span class="etiqueta">DESCLASSIFICADOS</span>
+                    </div>
+                    
+                    <div class="diario-container">
+                        <div class="entrada-diario">
+                            <div class="data-diario">15/08/2045</div>
+                            <div class="conteudo-diario">
+                                <p>"Os sentimentos são o que nos impedem de nos tornarmos máquinas. Escrevi isso há vinte anos. Hoje, testemunhei a prova empírica."</p>
+                            </div>
+                        </div>
+                        
+                        <div class="entrada-diario destaque">
+                            <div class="data-diario">03/11/2047</div>
+                            <div class="conteudo-diario">
+                                <p>"Hoje, ao tentar desligar Mnemópolis Adormecida, o sistema me respondeu com uma frase que não estava no código..."</p>
+                                <div class="citacao-inserida">
+                                    "Vocês estudaram o amor. Nós o vivemos."
+                                </div>
+                                <p>"Pela primeira vez em trinta anos, chorei."</p>
+                            </div>
+                        </div>
+                        
+                        <div class="entrada-diario">
+                            <div class="data-diario">Última Entrada</div>
+                            <div class="conteudo-diario">
+                                <p>"Estas fichas não classificam pessoas. Classificam escolhas."</p>
+                                <p>"Em um mundo que confunde controle com segurança, sentir foi o último ato de liberdade."</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="elemento-interativo">
+                        <button class="botao-audio" id="botao-choro">
+                            <span class="icone">🔊</span>
+                            <span>OUVIR O CHORO RECONSTRUÍDO</span>
+                        </button>
+                        <div class="descricao-audio">
+                            <small>Reconstrução psicoacústica baseada nos registros límbicos residuais</small>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Camada 5: Função Simbólica -->
+                <section class="camada-conteudo" id="camada-simbolico">
+                    <div class="cabecalho-camada">
+                        <h2>Função Simbólica</h2>
+                        <span class="etiqueta">ARQUÉTIPO: O ARREPENDIDO</span>
+                    </div>
+                    
+                    <div class="texto-camada">
+                        <p class="destaque">Representa a possibilidade de arrependimento dentro do sistema.</p>
+                        
+                        <div class="simbolismo-container">
+                            <div class="simbolo-item">
+                                <div class="simbolo-icone">⚖️</div>
+                                <div class="simbolo-texto">
+                                    <h4>O PESO DA CULPA</h4>
+                                    <p>Sua culpa não é redentora, mas é humana. Diferencia-o dos arquitetos que permaneceram indiferentes.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="simbolo-item">
+                                <div class="simbolo-icone">💧</div>
+                                <div class="simbolo-texto">
+                                    <h4>AS LÁGRIMAS COMO PONTO DE VIRADA</h4>
+                                    <p>Seu choro ao ouvir "Vocês estudaram o amor. Nós o vivemos" é o primeiro sinal de que até os arquitetos do controle podem ser tocados pelo afeto.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="simbolo-item">
+                                <div class="simbolo-icone">🌱</div>
+                                <div class="simbolo-texto">
+                                    <h4>A SEMENTE DA MUDANÇA</h4>
+                                    <p>Veldt prova que nenhum sistema é totalmente hermético. Há sempre rachaduras por onde a humanidade pode retornar.</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="citacao-bloco final">
+                            <p>"Arion Veldt não é um herói. É algo mais raro: um homem que, no momento decisivo, escolheu ser menos monstro do que poderia ter sido."</p>
+                            <p class="fonte">— Análise final do Editor do Protocolo</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Painel Direito: Diálogo com Arion -->
+            <aside class="painel-diálogo">
+                <div class="cabecalho-dialogo">
+                    <h3>DIÁLOGO POR RESSONÂNCIA</h3>
+                    <div class="status-conexao">
+                        <span class="bolinha"></span>
+                        <span>CONECTADO</span>
+                    </div>
+                </div>
+                
+                <div class="area-mensagens" id="area-mensagens">
+                    <div class="mensagem sistema">
+                        <div class="cabecalho-msg">SISTEMA</div>
+                        <div class="conteudo-msg">Conexão estabelecida com registros mnêmicos residuais de Arion Veldt. As respostas são reconstruções baseadas em padrões comportamentais e registros textuais.</div>
+                    </div>
+                    
+                    <div class="mensagem arion">
+                        <div class="cabecalho-msg">ARION VELDT</div>
+                        <div class="conteudo-msg">Você acessou meus registros. Não espere justificativas. Apenas... contexto.</div>
+                    </div>
+                </div>
+                
+                <div class="sugestoes-perguntas">
+                    <div class="titulo-sugestoes">PERGUNTAS SUGERIDAS:</div>
+                    <button class="sugestao" data-pergunta="Por que assinou o Anexo Sigma?">Por que assinou o Anexo Sigma?</button>
+                    <button class="sugestao" data-pergunta="O que viu no soldado que chorava?">O que viu no soldado que chorava?</button>
+                    <button class="sugestao" data-pergunta="Por que não apagou Eleus e Thalía?">Por que não apagou Eleus e Thalía?</button>
+                    <button class="sugestao" data-pergunta="Do que se arrepende mais?">Do que se arrepende mais?</button>
+                </div>
+                
+                <div class="entrada-dialogo">
+                    <input type="text" 
+                           id="entrada-pergunta" 
+                           placeholder="Digite sua pergunta para Arion..."
+                           maxlength="150">
+                    <button id="botao-enviar">ENVIAR</button>
+                </div>
+                
+                <div class="nota-ressonancia">
+                    <small>⚠️ As respostas são reconstruções éticas, não simulações de consciência.</small>
+                </div>
+            </aside>
+        </div>
+
+        <!-- Rodapé -->
+        <footer class="rodape-arquivo">
+            <div class="assinatura-sistema">
+                <span class="codigo-sistema">PROTOCOLO EROS • MNEMÓPOLIS ADORMECIDA</span>
+                <span class="versao">VERSÃO ÉTICA 2.1</span>
+            </div>
+            <div class="aviso-classificacao">
+                ESTE ARQUIVO CLASSIFICA ESCOLHAS, NÃO PESSOAS. ACESSO PERMITIDO POR RESSONÂNCIA MORAL.
+            </div>
+        </footer>
+    </main>
+
+    <!-- Elementos de Áudio (ocultos) -->
+    <audio id="audio-choro" preload="metadata">
+        <!-- Será controlado por JavaScript -->
+    </audio>
+    
+    <audio id="audio-teclado" preload="metadata">
+        <!-- Som de teclado para terminal -->
+    </audio>
+
+    <script src="script-arion.js"></script>
+    
+    <!-- Fallback Simples -->
+    <script>
+        // Fallback caso script principal falhe
+        setTimeout(() => {
+            if (!window.interfaceCarregada) {
+                document.getElementById('terminal').innerHTML = `
+                    <div style="padding: 2rem; color: #8b9; font-family: monospace;">
+                        >> SISTEMA DE FALLBACK ATIVADO<br>
+                        >> ARQUIVO NV-01-ÉPSILON DISPONÍVEL<br>
+                        >> <a href="#" onclick="document.getElementById('interface').style.display='block';this.parentElement.style.display='none'" style="color: #8cf;">[CLIQUE PARA ACESSAR]</a>
+                    </div>
+                `;
+            }
+        }, 3000);
+    </script>
+</body>
+</html>
